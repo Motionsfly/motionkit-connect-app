@@ -21,8 +21,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Ensure Android SDK packages
+        run: |
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          echo "Using SDK at: $SDK"
+          SM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SM" --licenses >/dev/null 2>&1 || true
+          "$SM" "platform-tools" "platforms;android-34" "build-tools;34.0.0" >/dev/null 2>&1 || true
 
       - name: Make gradlew executable
         run: chmod +x ./gradlew
@@ -48,7 +53,7 @@ jobs:
           tag_name: app-v1.0.0
           name: MotionKit Connect v1.0.0
           body: |
-            MotionKit Connect — Android companion app for the MotionKit plugin.
+            MotionKit Connect - Android companion app for the MotionKit plugin.
             Download **MotionKit-Connect.apk** below and install it on your Android phone.
           files: out/MotionKit-Connect.apk
           fail_on_unmatched_files: true
