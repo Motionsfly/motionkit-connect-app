@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MotionKit Connect</string>
+    <string name="tagline">by Motionsfly</string>
+    <string name="scan_cta">Scan QR to Connect</string>
+    <string name="scan_hint">Open MotionKit on your computer, go to the Connect tab, and scan the QR code shown there.</string>
+    <string name="enter_url">Enter link manually</string>
+    <string name="reconnect">Reconnect last session</string>
+    <string name="scanning">Point your camera at the MotionKit QR code</string>
+    <string name="perm_camera">Camera permission is needed to scan the QR code.</string>
+    <string name="not_mk_code">That is not a MotionKit Connect link.</string>
+    <string name="close">Close</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mk_bg">#07080C</color>
+    <color name="mk_surface">#12141C</color>
+    <color name="mk_text">#FFFFFF</color>
+    <color name="mk_sub">#9AA3B2</color>
+    <color name="mk_accent">#6D5DF6</color>
+    <color name="mk_accent2">#4F8BFF</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="scrim">#99000000</color>
+</resources>
