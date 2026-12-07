@@ -116,8 +116,13 @@ class ConnectActivity : AppCompatActivity() {
             ): Boolean {
                 fileCallback?.onReceiveValue(null)
                 fileCallback = filePathCallback
+                val chooserIntent = params?.createIntent()
+                if (chooserIntent == null) {
+                    fileCallback = null
+                    return false
+                }
                 return try {
-                    fileChooser.launch(params?.createIntent())
+                    fileChooser.launch(chooserIntent)
                     true
                 } catch (e: Exception) {
                     fileCallback = null
